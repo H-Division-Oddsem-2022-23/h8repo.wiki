@@ -19,3 +19,32 @@
 |10|How does it avoid collision|ultra sonic sensor| | yes| |
 |11|How do you know if trolley falls from your path|buzzes alarm| |yes| |
 |12|How do you make the trolley yours|by scanning QR code of the trolley|yes| | |
+
+
+2.2 List of objectives
+
+|sl.no|Objectives|
+|-----|----------|
+|1|Speed of the trolley|
+|2|Weight of the trolley|
+|3|Material of the trolley|
+|4|Open or closed lid|
+|5|Compartments|
+|6|Scanning QR code|
+
+
+2.3 List of functions
+
+|sl.no|Functions|
+|-----|---------|
+|1|Ultra sonic sensor to avoid collision|
+|2|Buzzes alarm when falls from path|
+
+
+2.4 List of constraints
+
+|sl.no|Constraints|
+|-----|-----------|
+|1|Budget of the trolley|
+|2|Capacity of the trolley|
+
