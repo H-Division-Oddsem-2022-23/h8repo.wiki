@@ -1,3 +1,19 @@
+**Need statement**:-
+  
+ An trolley system is a easy way to carry the materials but people found some developments in it hence clients approached our students to make smart trolley system with bill reader and all and it is better to apply GPS as path follower so that trolley will not follow others 
 
-[ED Worksheet 2.xlsx](https://github.com/H-Division-Oddsem-2022-23/h8repo/files/10309248/ED.Worksheet.2.xlsx)
-Welcome to the h8repo wiki!
+2.1 Question and Answer
+|sl.no|Questions|Answers|Objective|Functions|constraints|
+|-----|---------|-------|---------|---------|-----------|
+|1|What should be the size of trolley|20:12:10|yes| | |
+|2|What is the budget of trolley|3000| | |yes|
+|3|How much minimum weight should trolley hold|15kg| | |yes|
+|4|What should be the speed of trolley|2kmph| yes| | |
+|5|What should be the Weight of trolley|8kg|yes| | |
+|6|Which material should be used for making trolley|steel|yes| | |
+|7|How do you make the trolley to follow you| by applying path follower| |yes| |
+|8|How do you want the trolley lid to be|its to be open|yes| | |
+|9|How do you split items in trolley|by making compartments|yes| | |
+|10|How does it avoid collision|ultra sonic sensor| | yes| |
+|11|How do you know if trolley falls from your path|buzzes alarm| |yes| |
+|12|How do you make the trolley yours|by scanning QR code of the trolley|yes| | |
