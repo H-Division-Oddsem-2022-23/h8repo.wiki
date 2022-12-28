@@ -1,3 +1,5 @@
+2 Problem Defination
+
 **Need statement**:-
   
  An trolley system is a easy way to carry the materials but people found some developments in it hence clients approached our students to make smart trolley system with bill reader and all and it is better to apply GPS as path follower so that trolley will not follow others 
