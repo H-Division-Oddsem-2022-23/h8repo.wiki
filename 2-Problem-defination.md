@@ -4,7 +4,7 @@
   
  A trolley system to carry out wheat of same grade counts its weight and place it down to a desired place  using trolley system or at any place where the person want to keep it. 
 
-2.1 Question and Answer
+## 2.1 QUESTIONS AND ANSWERS
 |sl.no|Questions|Answers|Objective|Functions|constraints|
 |-----|---------|-------|---------|---------|-----------|
 |1|What should be the size of trolley|2feet x 2feet x 2feet|| | yes|
@@ -19,7 +19,7 @@
 |10|How to calculate weight of the wheat|weight sensor||yes | |
 |11|How to calculate price of the wheat|42xweight of the wheat|||yes|
 
-2.2 List of objectives
+## 2.2 LIST OF OBJECTIVES
 
 |sl.no|Objectives|
 |-----|----------|
@@ -27,7 +27,7 @@
 |2|Material of the trolley|
 
 
-2.3 List of functions
+## 2.3 LIST OF FUNCTIONS
 
 |sl.no|Functions|
 |-----|---------|
@@ -37,7 +37,7 @@
 |4|stop when anyone or any object comes in between|
 
 
-2.4 List of constraints
+## 2.4 LIST OF CONSTARINTS
 
 |sl.no|Constraints|
 |-----|-----------|
