@@ -2,7 +2,7 @@
 
 **Need statement**:-
   
- A trolley system to carry out wheat of same grade counts its weight and place it down to a desired place  using trolley system or at any place where the person want to keep it. 
+ Local supermart situated in Belagavi is getting too crowded at billing station hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley can/should be controlled through App and Functions to be controlled like small to & fro Movements Front & Back and left & Right turns.
 
 ## 2.1 QUESTIONS AND ANSWERS
 |sl.no|Questions|Answers|Objective|Functions|constraints|
@@ -26,6 +26,10 @@
 |1|Weight of the trolley|
 |2|Material of the trolley|
 
+ PROBLEM DEFINATION VERSION 1.1:
+Local godown situated in Belagavi is getting too crowded at billing station and taking more time to display weight of the product hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley can/should be controlled through App like small to & fro Movements Front & Back and left & Right turns. Design a Automatic Smart Trolley of 20 kg which is made of suitable material.
+
+
 
 ## 2.3 LIST OF FUNCTIONS
 
@@ -36,6 +40,8 @@
 |3|calculate the price of the wheat|
 |4|stop when anyone or any object comes in between|
 
+Problem Definition Version 1.2 :-
+Local godown situated in Belagavi is getting too crowded at billing station and taking more time to display weight of the product  hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley can/should be controlled through App like small to &o Movements Front & Back and left & Right turns. Design a Automatic Smart Trolley System, which is able to sense the weight and calculate the price in a Cart and Print Total Bill Amount of both offline and Online Methods, It should stop when anyone comes in between . 
 
 ## 2.4 LIST OF CONSTARINTS
 
@@ -46,3 +52,6 @@
 |3|speed of the trolley|
 |4|weight of the trolley|
 |5|price of the wheat| 
+
+Problem Definition Version 1.3 :-
+Local godown situated in Belagavi is getting too crowded at billing station and taking more time to display weight of the product  hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley can/should be controlled through App like small to &o Movements Front & Back and left & Right turns.Design a automatic smart trolley which is of budget 3000/-.having capacity of 110kg and speed of 2kmph,price of wheat calculated by the formula weight*amount of wheat per kg.
