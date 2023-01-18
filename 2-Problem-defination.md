@@ -27,7 +27,7 @@
 |2|Material of the trolley|
 
  PROBLEM DEFINATION VERSION 1.1:
-Local godown situated in Belagavi is getting too crowded at billing station and taking more time to display weight of the product hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley can/should be controlled through App like small to & fro Movements Front & Back and left & Right turns. Design a Automatic Smart Trolley of 20 kg which is made of suitable material.
+Local godown situated in Belagavi is getting too crowded at billing station and taking more time to display weight of the product hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley can/should be controlled through App like small to & fro Movements Front & Back and left & Right turns. Design a Automatic Smart Trolley of 8 kg which is made of suitable material.
 
 
 
