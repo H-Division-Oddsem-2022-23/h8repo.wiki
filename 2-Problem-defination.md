@@ -2,7 +2,7 @@
 
 **Need statement**:-
   
- Local supermart situated in Belagavi is getting too crowded at billing station hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley can/should be controlled through App and Functions to be controlled like small to & fro Movements Front & Back and left & Right turns.
+ Local godown situated in Belagavi is getting too crowded at billing station hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley can/should be controlled through App and Functions to be controlled like small to & fro Movements Front & Back and left & Right turns.
 
 ## 2.1 QUESTIONS AND ANSWERS
 |sl.no|Questions|Answers|Objective|Functions|constraints|
@@ -27,7 +27,7 @@
 |2|Material of the trolley|
 
  PROBLEM DEFINATION VERSION 1.1:
-Local godown situated in Belagavi is getting too crowded at billing station and taking more time to display weight of the product hence they are in need of smart trolly system where the billing and payment shall happen at the trolly itself thereby reducing staff at billing station. The Trolley is made to follow the path and should be controlled through IR sensor . Design a Automatic Smart Trolley of 2-4 kg which is made of suitable material.
+Local godown situated in Belagavi is getting too crowded at billing station and taking more time to display weight of the product hence they are in need of smart trolley system where the billing and payment shall happen at the trolley itself thereby reducing staff at billing station. The Trolley is made to follow the path and should be controlled through IR sensor . Design a Automatic Smart Trolley of 2-4 kg which is made of suitable material.
 
 
 
